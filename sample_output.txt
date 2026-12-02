@@ -1,0 +1,18 @@
+SAMPLE OUTPUT (illustrative)
+
+========== EXPENSE TRACKER ==========
+1. Add expense
+2. View all expenses
+3. Show totals by category
+4. Save and exit
+Choose an option (1-4): 3
+
+TOTAL SPENDING BY CATEGORY
+--------------------------------
+Books                    250.00
+Food                     240.00
+Travel                    60.00
+--------------------------------
+Overall total            550.00
+
+NOTE: This output illustrates the included sample expenses.csv data.
